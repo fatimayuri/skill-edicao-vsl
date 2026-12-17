@@ -1,0 +1,16 @@
+{
+ "nome": "Exemplo de formato",
+ "origem": "Tiradas a olho dos quadros. Só para comparar: cliente nenhum usa esta paleta.",
+ "cores": {
+  "forte":    {"grade": ["#ffc400", "#ff8c00", "#fa5410"], "contorno": null},
+  "negativo": {"grade": ["#ff2828", "#e20c18", "#be0012"], "contorno": null},
+  "positivo": {"grade": ["#aaff28", "#5aeb3c", "#28cd46"], "contorno": null},
+  "alerta":   {"grade": ["#ff3c78", "#f01955", "#d20a3c"], "contorno": null},
+  "branco":   {"grade": ["#ffffff", "#ffffff", "#ffffff"], "contorno": null}
+ },
+ "fundo": ["#224a34", "#091b12"],
+ "marca": "#e21422",
+ "x": "#80000e",
+ "sublinhado": "#e21422",
+ "sombra": "#000000"
+}
